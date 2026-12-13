@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap');
+main{
+   height: 68vh;
+   padding-top: 175px; 
+background: linear-gradient(0deg, rgb(200, 255, 168) 13%, rgb(255, 255, 255) 41%, rgb(255, 223, 211) 61%, rgb(255, 207, 207) 88%, #ffd0cc 99%);
+}
+.logo{
+    width: 100px;
+    height: 100px;
+}
+.sec{
+    font-family: "Caveat", cursive;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+header{
+
+    background-color:rgb(255, 208, 204);
+    display: flex; 
+    justify-content: space-between;
+    
+}
+a{
+    size: 50px;;
+    font-family
+    color: white;
+    text-decoration: none;
+}
+button{
+    background-color:rgb(165, 255, 154)
+    
+}
+.start{
+    color: black;
+    background-color: rgb(255, 210, 203);
+    border-radius: 20%;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    height: 50px;
+    width: 10%;
+     
+    
+}
+h1{
+    font-size: 55px;
+}
+p{
+    font-size: 40px;
+}
+nav{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 90%;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+.slider{
+    height: 500px;
+    width: 900px;
+}
